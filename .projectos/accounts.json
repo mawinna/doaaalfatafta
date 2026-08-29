@@ -1,0 +1,7 @@
+{
+  "accounts": [
+    { "service": "GitHub", "account": "mawinna", "use": "repo + Pages hosting", "state": "active" },
+    { "service": "Porkbun", "account": "unknown", "use": "domain registrar + DNS for doaaalfatafta.com", "state": "active" },
+    { "service": "everyayah.com", "account": "none needed", "use": "public CDN for Abu Bakr Ash-Shatri per-ayah audio", "state": "external dependency" }
+  ]
+}

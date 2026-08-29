@@ -1,0 +1,9 @@
+{
+  "name": "doaaalfatafta.com",
+  "goal": "Personal Quran memorization hub for the owner and one friend, publicly reachable at doaaalfatafta.com, featuring Abu Bakr Ash-Shatri recitation audio (streamed ayah-by-ayah), bundled Quran text, and memorization aids (verse hiding, ayah looping, progress tracking).",
+  "definition_of_done": "Site live at doaaalfatafta.com: surah picker, Arabic verse-by-verse display, Shatri audio playback with repeat/loop, hide-and-reveal memorization mode, per-user local progress. No backend, no accounts.",
+  "type": "website",
+  "hosting": "GitHub Pages (repo mawinna/doaaalfatafta), custom domain via Porkbun DNS",
+  "architecture": "Static single-page app. Bundled Quran text JSON (Uthmani). Audio streamed from everyayah.com (Abu_Bakr_Ash-Shaatree_128kbps, per-ayah mp3). Progress in localStorage.",
+  "created": "2026-08-29"
+}

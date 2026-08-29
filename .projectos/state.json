@@ -1,0 +1,7 @@
+{
+  "current_phase": "build memorization app",
+  "next_action": "t2: fetch and bundle Quran text JSON",
+  "history": [
+    { "date": "2026-08-29", "event": "Initialized ledger. Landing page (hi everyone + king.png) already live; pivoting site to Quran memorization hub." }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "tasks": [
+    { "id": "t1", "title": "Domain + hosting live (GitHub Pages + Porkbun DNS)", "status": "done", "evidence": "Repo mawinna/doaaalfatafta pushed, Pages enabled with CNAME doaaalfatafta.com; user added DNS records 2026-08-29." },
+    { "id": "t2", "title": "Bundle Quran text data (Uthmani, surah/ayah JSON)", "status": "ready", "deps": [] },
+    { "id": "t3", "title": "Build memorization SPA (surah list, verse display, Shatri audio, loop/repeat, hide/reveal, progress)", "status": "ready", "deps": ["t2"] },
+    { "id": "t4", "title": "Deploy and verify live on doaaalfatafta.com", "status": "ready", "deps": ["t3"] },
+    { "id": "t5", "title": "HTTPS enforcement once GitHub issues cert", "status": "blocked", "blocker": "GitHub cert issuance pending DNS propagation" }
+  ]
+}

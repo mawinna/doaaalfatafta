@@ -1,0 +1,9 @@
+{
+  "artifacts": [
+    { "path": "index.html", "role": "app shell (was landing page, becomes memorization app)", "state": "active" },
+    { "path": "king.png", "role": "site image from v1 landing page", "state": "active" },
+    { "path": "CNAME", "role": "GitHub Pages custom domain", "state": "active" },
+    { "path": "quran.json", "role": "bundled Quran text (Uthmani)", "state": "planned" },
+    { "path": "app.js / styles.css", "role": "app logic and styling", "state": "planned" }
+  ]
+}
