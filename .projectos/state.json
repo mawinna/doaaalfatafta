@@ -1,7 +1,8 @@
 {
-  "current_phase": "build memorization app",
-  "next_action": "t2: fetch and bundle Quran text JSON",
+  "current_phase": "live",
+  "next_action": "Optional polish per user feedback (e.g. translation toggle, tajweed coloring, HTTPS enforce once cert issues)",
   "history": [
-    { "date": "2026-08-29", "event": "Initialized ledger. Landing page (hi everyone + king.png) already live; pivoting site to Quran memorization hub." }
+    { "date": "2026-08-29", "event": "Initialized ledger. Landing page (hi everyone + king.png) already live; pivoting site to Quran memorization hub." },
+    { "date": "2026-08-29", "event": "Built and deployed memorization app: bundled Uthmani text (114/6236), Shatri audio streaming from everyayah.com, repeat/loop/hide/progress features. DNS resolved, site live (HTTP 200)." }
   ]
 }
